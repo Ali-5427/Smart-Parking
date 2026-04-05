@@ -1,0 +1,28 @@
+name: smart-parking-openenv
+description: Smart Parking Allocation Environment using Reinforcement Learning concepts
+version: 1.0.0
+
+environment:
+  entry_point: env.environment:SmartParkingEnv
+
+tasks:
+  - id: T1
+    name: Easy Parking Allocation
+    description: Allocate a parking slot for a simple request
+    difficulty: easy
+    entry_point: tasks.task_easy:create_easy_env
+    grader: graders.grader_easy:grade_easy
+
+  - id: T2
+    name: Medium Parking Allocation
+    description: Allocate parking with EV and VIP constraints
+    difficulty: medium
+    entry_point: tasks.task_medium:create_medium_env
+    grader: graders.grader_medium:grade_medium
+
+  - id: T3
+    name: Hard Parking Allocation
+    description: Allocate parking with multiple constraints including accessibility
+    difficulty: hard
+    entry_point: tasks.task_hard:create_hard_env
+    grader: graders.grader_hard:grade_hard

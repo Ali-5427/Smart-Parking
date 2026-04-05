@@ -1,0 +1,12 @@
+[project]
+name = "smart-parking-openenv"
+version = "1.0.0"
+description = "Smart Parking Allocation OpenEnv"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "pydantic"
+]
+
+[project.scripts]
+server = "server.app:main"
